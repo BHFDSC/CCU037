@@ -27,6 +27,7 @@ The issues stated above will be addressed in outputs from a number of related su
 
 * [CCU037_01: Ethnicity data resource in population-wide health records: completeness, coverage and granularity of diversity](https://github.com/BHFDSC/CCU037_01)
 * [CCU037_02: Ethnic disparities in COVID-19 mortality and cardiovascular disease in England and Wales between 2020-2022](https://github.com/BHFDSC/CCU037_02)
+* [CCU037_03: Towards mitigating health inequity via machine learning: a nationwide cohort study to develop and validate ethnicity-specific models for prediction of cardiovascular disease risk in COVID-19 patients](https://github.com/BHFDSC/CCU037_03)
 
 > Links to repositories for additional outputs will follow in due course.
 
